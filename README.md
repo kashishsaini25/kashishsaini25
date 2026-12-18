@@ -72,14 +72,6 @@ Uses BioBERT on VAERS reports to predict how serious an adverse drug reaction is
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kashishsaini25&layout=compact&hide_border=true&bg_color=F8FAFF&title_color=4F46E5&text_color=1E293B" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kashishsaini25&bg_color=F8FAFF&color=4F46E5&line=0EA5E9&point=4F46E5&area=true&area_color=E0E7FF&hide_border=true" width="95%" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kashishsaini25/kashishsaini25/output/github-snake.svg" />
-</p>
-
 <p align="center">Feel free to reach out if you want to talk about any of these projects!</p>
 
 <p align="center">
