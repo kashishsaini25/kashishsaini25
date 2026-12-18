@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:0EA5E9&height=190&section=header&text=Kashish&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=Final%20year%20CSE%20(AI%20%26%20ML)%20%C2%B7%20Bennett%20University&descSize=16&descAlignY=58&descColor=E0E7FF&animation=fadeIn" width="100%" />
+  <img src="header.svg" width="100%" />
 </p>
 
 <p align="center">
@@ -83,5 +83,5 @@ Uses BioBERT on VAERS reports to predict how serious an adverse drug reaction is
 <p align="center">Feel free to reach out if you want to talk about any of these projects!</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:4F46E5&height=100&section=footer" width="100%" />
+  <img src="footer.svg" width="100%" />
 </p>
