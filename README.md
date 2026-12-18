@@ -28,26 +28,26 @@ I mostly work with Python and I've been spending a lot of time on RAG, NLP and L
 ## What I do
 
 <p align="center">
-  <img src="assets/what-i-do.svg" width="100%" />
+  <img src="what-i-do.svg" width="100%" />
 </p>
 
 <br />
 
 ## What I've built
 
-<a href="https://isi-smart-hub-opal.vercel.app"><img src="assets/isi-smart-hub.svg" width="100%" /></a>
+<a href="https://isi-smart-hub-opal.vercel.app"><img src="isi-smart-hub.svg" width="100%" /></a>
 
 My family runs ISI (Indian Silicon Industry), a business that sells plastic moulds, paver moulds and wall panels. I made this website so customers can check products themselves and message us on WhatsApp to order. The owner side reads bills (even handwritten ones) with AI, updates the stock on its own, and reminds us when a regular customer hasn't reordered or a payment is still pending. [Live site](https://isi-smart-hub-opal.vercel.app) · [Code](https://github.com/kashishsaini25/isi-smart-hub)
 
 <br />
 
-<a href="https://github.com/kashishsaini25/ADE-Assist"><img src="assets/ade-assist.svg" width="100%" /></a>
+<a href="https://github.com/kashishsaini25/ADE-Assist"><img src="ade-assist.svg" width="100%" /></a>
 
 Answers questions about medicines using 29 FDA drug labels. Every answer shows where it came from, and if the labels don't have the answer it just says so instead of making something up. I compared FAISS, BM25 and hybrid search on 32 questions I labelled myself. [Code](https://github.com/kashishsaini25/ADE-Assist)
 
 <br />
 
-<a href="https://github.com/kashishsaini25/ADEGuard"><img src="assets/adeguard.svg" width="100%" /></a>
+<a href="https://github.com/kashishsaini25/ADEGuard"><img src="adeguard.svg" width="100%" /></a>
 
 Uses BioBERT on VAERS reports to predict how serious an adverse drug reaction is. It also pulls out medical terms with NER, and I used SHAP and LIME to see why the model makes each prediction. [Code](https://github.com/kashishsaini25/ADEGuard)
 
